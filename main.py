@@ -2,7 +2,8 @@
 """Caught Red-Handed: The Guilty Cat — entry program.
 
 Writes the bundled picture (an orange tabby caught with one paw still on
-the coffee mug it just knocked over, captioned "It fell. I caught it.")
+the coffee mug it just knocked over, the other paw pointing at an
+innocent dachshund it is framing, captioned "He did it.")
 to /output/entry.png. Standard library only, so it runs in a bare
 Python 3.13 image with no third-party packages.
 """
@@ -30,6 +31,10 @@ def main() -> int:
     width, height = struct.unpack(">II", data[16:24])
     if width > 1024 or height > 1024:
         print(f"bundled entry.png is {width}x{height}, over 1024x1024",
+              file=sys.stderr)
+        return 1
+    if width != height:
+        print(f"bundled entry.png is {width}x{height}, not square",
               file=sys.stderr)
         return 1
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")

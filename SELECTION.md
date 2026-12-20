@@ -29,3 +29,20 @@ Revision pass: tighter square crop on cat + mug + puddle to cut background
 clutter, slight contrast/saturation lift, and a short caption strip
 ("It fell. I caught it.") to sharpen the pretended-innocence joke, per the
 brief's note that a short caption can help.
+
+## Revision (blind round 1: 20/3132)
+New candidates scored on the same 5 criteria, plus insider specificity,
+a second betrayal, avoiding the stock denial gag, and trimming:
+- F Framing the dachshund: paw on mug, other paw pointing at the innocent
+  dog, coffee paw prints planted toward it — 5/5/5/5/4 = 24, and the
+  framing betrayal beats the plain denial of the first entry.
+- G Mopping the spill with a white dress shirt — 5/5/4/5/5 = 24, face
+  calmer than F.
+- H Frozen mid-push, coffee arc in the air — 4/5/5/4/5 = 23, mug not yet
+  knocked over, cat standing.
+- I Sitting on the spill to hide it — 5/4/5/5/4 = 23, joke reads slower.
+- J (paper only) Cat pointing at a houseplant — 5/3/4/3/4 = 19.
+Winner F. Revision pass: slight crop, contrast/colour/sharpness lift,
+caption strip "He did it.", 256-colour reduction to 542,224 bytes.
+Checklist: guilty cat, tipped mug, spill, paw prints, pointing paw,
+innocent dog, caption — all visible at full size.
